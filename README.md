@@ -22,8 +22,8 @@ Funciones:
 -Transferencia entre cuentas habilitadas
 
 Cuentas habilitadas:
-Cuenta 1 (La que tiene mucho saldo):
 
+        Cuenta 1 (La que tiene mucho saldo):
         Número de cuenta: 1001
         PIN: 1234
         Cuenta 2 (La que tiene poco saldo):
